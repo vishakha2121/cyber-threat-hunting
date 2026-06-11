@@ -1,0 +1,57 @@
+:root {
+  --primary: #00ff88;
+  --primary-dark: #00cc66;
+  --secondary: #ff3366;
+  --dark: #0a0e27;
+  --darker: #050814;
+  --light: #e0e0e0;
+  --gray: #2a2f4a;
+  --success: #00ff88;
+  --warning: #ffaa00;
+  --danger: #ff3366;
+  --info: #00ccff;
+}
+
+.card {
+  background: rgba(26, 31, 58, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  border: 1px solid rgba(0, 255, 136, 0.2);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: var(--primary);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 255, 136, 0.1);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: var(--darker);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px var(--primary);
+}
+
+.status-active {
+  color: var(--success);
+  animation: pulse 2s infinite;
+}
+
+.status-warning {
+  color: var(--warning);
+}
+
+.status-danger {
+  color: var(--danger);
+}

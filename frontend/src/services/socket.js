@@ -1,0 +1,18 @@
+import { io } from 'socket.io-client';
+
+const SOCKET_URL = process.env.REACT_APP_SOCKET_URL || 'http://localhost:8000';
+
+const socket = io(SOCKET_URL, {
+  transports: ['websocket'],
+  autoConnect: true,
+});
+
+socket.on('connect', () => {
+  console.log('WebSocket connected');
+});
+
+socket.on('disconnect', () => {
+  console.log('WebSocket disconnected');
+});
+
+export default socket;
